@@ -805,6 +805,96 @@ export default function App() {
           </div>
         </section>
 
+        {/* SECTION: CONHEÇA O MENTOR */}
+        <section id="backstage-mentor" className="py-12 my-12 border-t border-gray-900 relative">
+          <div className="absolute top-0 right-0 w-8 h-8 border-t-2 border-r-2 border-[#FF007F]/25"></div>
+          <div className="absolute bottom-0 left-0 w-8 h-8 border-b-2 border-l-2 border-[#FF007F]/25"></div>
+
+          <div className="text-center space-y-2 mb-10">
+            <span className="text-[10px] font-mono text-[#00F0FF] uppercase tracking-wider block font-bold">[ ENGENHARIA E CONHECIMENTO ]</span>
+            <h3 className="text-2xl sm:text-3xl font-display font-extrabold text-white">Conheça o Mentor</h3>
+            <p className="text-sm text-gray-400 max-w-xl mx-auto">
+              Aprenda com quem tem bagagem sólida em tecnologia e desenvolveu a automação perfeita para o TikTok Shop.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center max-w-4xl mx-auto bg-[#131316] rounded-2xl p-6 sm:p-8 border border-gray-800 shadow-[0_4px_30px_rgba(0,0,0,0.5)]">
+            
+            {/* Left Col: Headshot Image with cyberpunk scanner effect */}
+            <div className="md:col-span-5 flex justify-center w-full">
+              <div className="relative group w-full max-w-[280px] aspect-square rounded-xl overflow-hidden border-2 border-[#00F0FF] shadow-[0_0_20px_rgba(0,240,255,0.2)]">
+                {/* Scanner pulse effect on image hover */}
+                <div className="absolute top-0 left-0 w-full h-[2px] bg-[#00F0FF] animate-scanline pointer-events-none z-10"></div>
+                
+                {/* Responsive Image */}
+                <img 
+                  src="https://i.imgur.com/4VTx1ZM.png" 
+                  alt="Lúcio Pascoal" 
+                  referrerPolicy="no-referrer"
+                  className="w-full h-full object-cover transition-all duration-500 transform group-hover:scale-105"
+                  onError={(e) => {
+                    // Fallback to a high quality professional profile image if Imgur blocks hotlinking
+                    e.currentTarget.src = "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=600";
+                  }}
+                />
+                
+                {/* Absolute overlay elements */}
+                <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black via-black/40 to-transparent p-4 text-center">
+                  <span className="text-[10px] font-mono tracking-widest text-[#00F0FF] font-bold">[ LÚCIO PASCOAL ]</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Right Col: Resume details and copy */}
+            <div className="md:col-span-7 space-y-5 text-left">
+              <div className="space-y-2">
+                <div className="inline-flex items-center space-x-1.5 px-2.5 py-1 rounded bg-[#39FF14]/10 border border-[#39FF14]/30 text-[#39FF14] text-xs font-mono font-bold uppercase">
+                  <Cpu className="w-3.5 h-3.5" />
+                  <span>SISTEMAS & INTELIGÊNCIA ARTIFICIAL</span>
+                </div>
+                <h4 className="text-2xl font-display font-extrabold text-white font-sans">Lúcio Pascoal</h4>
+                <p className="text-xs font-mono text-gray-400">
+                  Especialista em IA & TikTok Shop Creator
+                </p>
+              </div>
+
+              <p className="text-sm sm:text-base text-gray-300 leading-relaxed font-sans">
+                <strong className="text-white">Lúcio Pascoal</strong> - analista de sistemas a mais de 20 anos, especialista em inteligência artificial e <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF007F] to-[#00F0FF] font-extrabold font-mono">TIKTOKSHOP CREATOR!</span>
+              </p>
+
+              <div className="border-t border-gray-800/80 pt-4 space-y-3">
+                <div className="flex items-start space-x-3">
+                  <div className="w-5 h-5 rounded-full bg-[#00F0FF]/15 border border-[#00F0FF]/40 flex items-center justify-center text-[#00F0FF] shrink-0 mt-0.5">
+                    <Check className="w-3 h-3" />
+                  </div>
+                  <p className="text-xs text-gray-400 font-sans">
+                    <strong className="text-white font-mono uppercase">20+ Anos de Carreira:</strong> Sólida experiência como analista de sistemas e desenvolvimento de soluções empresariais escaláveis e automatizadas.
+                  </p>
+                </div>
+
+                <div className="flex items-start space-x-3">
+                  <div className="w-5 h-5 rounded-full bg-[#FF007F]/15 border border-[#FF007F]/40 flex items-center justify-center text-[#FF007F] shrink-0 mt-0.5">
+                    <Check className="w-3 h-3" />
+                  </div>
+                  <p className="text-xs text-gray-400 font-sans">
+                    <strong className="text-white font-mono uppercase">Especialista em IA:</strong> Criação de agentes inteligentes e clones de voz biométricos desenhados para vender no piloto automático.
+                  </p>
+                </div>
+
+                <div className="flex items-start space-x-3">
+                  <div className="w-5 h-5 rounded-full bg-[#39FF14]/15 border border-[#39FF14]/40 flex items-center justify-center text-[#39FF14] shrink-0 mt-0.5">
+                    <Check className="w-3 h-3" />
+                  </div>
+                  <p className="text-xs text-gray-400 font-sans">
+                    <strong className="text-white font-mono uppercase">Creator Validado:</strong> Estruturas validadas dentro das mecânicas avançadas e algoritmos do próprio TikTok Shop.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
         {/* 6. DOBRA 5 (Oferta Final Irresistível) */}
         <section id="checkout" className="py-12 my-12 bg-[#131316] border-2 border-[#FF007F] rounded-2xl p-6 sm:p-10 text-center relative overflow-hidden max-w-2xl mx-auto shadow-[0_0_30px_rgba(255,0,127,0.15)]">
           
